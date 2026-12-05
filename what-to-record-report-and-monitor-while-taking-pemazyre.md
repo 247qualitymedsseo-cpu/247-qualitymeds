@@ -1,6 +1,6 @@
 # Feeling Well on Pemazyre Why Monitoring Still Matters
 
-The first [**Pemazyre**](https://247qualitymeds.com/product/pemigatinib/) prescription comes with a schedule, but following it involves more than counting tablets. Patients also need to know what the treatment break means, what to do after a missed dose and why blood tests and eye examinations remain important even when they feel well.
+The first prescription for [**Pemazyre in India**](https://247qualitymeds.com/product/pemigatinib/) comes with a schedule, but following it involves more than counting tablets. Patients also need to know what the treatment break means, what to do after a missed dose and why blood tests and eye examinations remain important even when they feel well.
 
 Pemazyre (pemigatinib) has different dosing schedules for its approved uses. This article focuses on the 21-day regimen for adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with an FGFR2 fusion or other rearrangement. For adults with relapsed or refractory myeloid/lymphoid neoplasms with an FGFR1 rearrangement, the recommended starting regimen is continuous daily treatment. The schedules should not be interchanged.
 
