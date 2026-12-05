@@ -60,6 +60,4 @@ Record when a problem began and how it affected eating, drinking or normal activ
 
 ## Conclusion
 
-A useful Pemazyre calendar includes dosing days, planned breaks, monitoring appointments and clear instructions for unexpected changes. Knowing what each part means helps patients follow their prescribed regimen and communicate specific concerns. Decisions about interruptions, dose reductions and restarting treatment should remain with the treating oncology team.
-
-Contact 24/7QualityMeds at **+91 9967979080** to access [**Pemazyre in India**](https://247qualitymeds.com/product/pemigatinib/).
+A useful Pemazyre calendar includes dosing days, planned breaks, monitoring appointments and clear instructions for unexpected changes. Knowing what each part means helps patients follow their prescribed regimen and communicate specific concerns. Decisions about interruptions, dose reductions and restarting treatment should remain with the treating oncology team. Contact 24/7QualityMeds at **+91 9967979080** to access [**Pemazyre in India**](https://247qualitymeds.com/product/pemigatinib/).
