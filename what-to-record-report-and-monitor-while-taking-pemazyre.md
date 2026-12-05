@@ -1,14 +1,4 @@
----
-title: Feeling Well on Pemazyre Why Monitoring Still Matters
----
-
 # Feeling Well on Pemazyre Why Monitoring Still Matters
-
-By [Jhon Mathews](https://medium.com/@jhonmathew159)
-
-![Taking Pemazyre in India? Monitoring Still Matters](https://miro.medium.com/v2/resize:fit:700/1*_dRMsNQxJ1Rw4ZhkqQC4oQ.png)
-
-[**Pemazyre in India**](https://247qualitymeds.com/product/pemigatinib/)
 
 The first [**Pemazyre**](https://247qualitymeds.com/product/pemigatinib/) prescription comes with a schedule, but following it involves more than counting tablets. Patients also need to know what the treatment break means, what to do after a missed dose and why blood tests and eye examinations remain important even when they feel well.
 
