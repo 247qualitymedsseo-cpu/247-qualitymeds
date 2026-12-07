@@ -74,7 +74,7 @@ By providing guidance throughout the process, patients can better understand eac
 
 ## Understanding Factors That Influence Canakinumab Price in India
 
-Many patients begin their search by looking for the Canakinumab price in India, but it is important to recognize that there is no single standard price applicable to every import request. Since the medicine is obtained through patient-specific international procurement rather than routine domestic distribution, several factors can influence the overall cost associated with obtaining treatment.
+Many patients begin their search by looking for the [canakinumab in India](https://247qualitymeds.com/product/canakinumab/) , but it is important to recognize that there is no single standard price applicable to every import request. Since the medicine is obtained through patient-specific international procurement rather than routine domestic distribution, several factors can influence the overall cost associated with obtaining treatment.
 
 These factors may include the prescribed dosage, treatment duration, country of procurement, international logistics, regulatory documentation, applicable import procedures, and cold-chain transportation requirements. Because every patient’s clinical needs and import arrangements differ, the final procurement cost may vary from one case to another.
 
