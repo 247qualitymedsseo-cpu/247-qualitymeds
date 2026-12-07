@@ -74,7 +74,7 @@ By providing guidance throughout the process, patients can better understand eac
 
 ## Understanding Factors That Influence Canakinumab Price in India
 
-Many patients begin their search by looking for the [canakinumab in India](https://247qualitymeds.com/product/canakinumab/) , but it is important to recognize that there is no single standard price applicable to every import request. Since the medicine is obtained through patient-specific international procurement rather than routine domestic distribution, several factors can influence the overall cost associated with obtaining treatment.
+Many patients begin their search by looking for the [Ilaris in India](https://247qualitymeds.com/product/canakinumab/) , but it is important to recognize that there is no single standard price applicable to every import request. Since the medicine is obtained through patient-specific international procurement rather than routine domestic distribution, several factors can influence the overall cost associated with obtaining treatment.
 
 These factors may include the prescribed dosage, treatment duration, country of procurement, international logistics, regulatory documentation, applicable import procedures, and cold-chain transportation requirements. Because every patient’s clinical needs and import arrangements differ, the final procurement cost may vary from one case to another.
 
@@ -88,4 +88,4 @@ Importing Canakinumab into India is a carefully regulated medical access process
 
 Understanding the process before beginning an import application can help patients and caregivers prepare the necessary documentation, work closely with their treating physician and navigate regulatory procedures more efficiently. Reviewing the Canakinumab prescribing information, maintaining complete medical records, and following the established patient import framework all contribute to a smoother procurement experience.
 
-Organizations such as 24/7QualityMeds support eligible patients by assisting with documentation, facilitating compliant procurement through verified international suppliers, and coordinating temperature-controlled delivery arrangements. Through this structured approach, patients can access authentic Canakinumab while preserving medicine quality and remaining aligned with India’s regulated patient import framework.
+Organizations such as 24/7QualityMeds support eligible patients by assisting with documentation, facilitating compliant procurement through verified international suppliers, and coordinating temperature-controlled delivery arrangements. Through this structured approach, patients can access authentic Canakinumab while preserving medicine quality and remaining aligned with India’s regulated patient import framework. Call 247QualityMeds at +91 9967979080 to buy Canakinumab, [Ilaris in India](https://247qualitymeds.com/product/canakinumab/) . 
