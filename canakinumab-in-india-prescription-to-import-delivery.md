@@ -12,7 +12,7 @@ Unlike commonly prescribed medicines available at retail pharmacies, Canakinumab
 
 The decision to import Canakinumab is based on medical necessity rather than convenience. When a treating specialist determines that the therapy is clinically appropriate and suitable alternatives are unavailable, international procurement may become the most practical option. This structured approach helps ensure that patients receive authentic medicines while complying with India’s regulatory requirements for patient-specific imports.
 
-Patients looking to buy Canakinumab should therefore understand that the process begins with a medical evaluation rather than a conventional pharmacy purchase. Every request is assessed individually, with procurement initiated only after the required documentation and regulatory conditions have been satisfied.
+Patients looking to [buy canakinumab](https://247qualitymeds.com/product/canakinumab/) should therefore understand that the process begins with a medical evaluation rather than a conventional pharmacy purchase. Every request is assessed individually, with procurement initiated only after the required documentation and regulatory conditions have been satisfied.
 
 ## Medical Assessment Before Starting the Import Process
 
