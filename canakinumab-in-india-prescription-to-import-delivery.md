@@ -50,7 +50,7 @@ Once the required documentation has been prepared and regulatory requirements ha
 
 Communication between all parties plays an important role throughout this journey. Medical documents may need to be verified before procurement is initiated, while shipment planning and import coordination help ensure that the medicine reaches India through appropriate channels. By following an organized procurement process, patients can access specialized therapies while maintaining confidence in the quality, authenticity, and regulatory compliance of the imported product.
 
-For patients seeking to buy Canakinumab, understanding this structured pathway is essential. Rather than purchasing the medicine through conventional retail channels, procurement takes place only after medical eligibility has been established and the necessary approvals have been obtained.
+For patients seeking to [buy canakinumab](https://247qualitymeds.com/product/canakinumab/) , understanding this structured pathway is essential. Rather than purchasing the medicine through conventional retail channels, procurement takes place only after medical eligibility has been established and the necessary approvals have been obtained.
 
 ## Preserving Medicine Quality Through Temperature-Controlled Logistics
 
