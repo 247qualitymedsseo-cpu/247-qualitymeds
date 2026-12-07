@@ -1,6 +1,6 @@
 # Tofersen After Prescription: Treatment Visits, Storage and What the Evidence Shows
 
-[**Qalsody in India**](https://247qualitymeds.com/product/tofersen/) available under **Named Patient Program**
+[Qalsody in India](https://247qualitymeds.com/product/tofersen/) available under **Named Patient Program**
 
 A prescription for tofersen can prompt a question: what did the treatment actually show in studies? The FDA label reports a 55% reduction in blood neurofilament light chain (NfL), a marker of nerve-cell injury, at 28 weeks, compared with a 12% increase with placebo. Yet the difference in the study’s main measure of daily functioning was not statistically significant. These findings help explain both the basis for approval and the uncertainty around how an individual patient may respond.
 
@@ -62,4 +62,4 @@ Having the treatment centre’s contact details available provides a practical w
 
 If you have been prescribed tofersen, arranging the medicine needs to fit with your treatment centre’s appointment and receiving arrangements. At 24/7QualityMeds, we draw on our experience in specialist medicine supply to coordinate sourcing, temperature-controlled logistics and delivery to the agreed destination. Our focus is timely access to your prescribed medicine, careful handling and clear updates throughout the supply process.
 
-For details on [**tofersen price in India**](https://247qualitymeds.com/product/tofersen/), availability and expected delivery timelines, contact **+91 9967979080** with your prescription, delivery location and planned treatment date.
+For details on [tofersen price in India](https://247qualitymeds.com/product/tofersen/), availability and expected delivery timelines, contact **+91 9967979080** with your prescription, delivery location and planned treatment date.
