@@ -62,4 +62,4 @@ Having the treatment centre’s contact details available provides a practical w
 
 If you have been prescribed tofersen, arranging the medicine needs to fit with your treatment centre’s appointment and receiving arrangements. At 24/7QualityMeds, we draw on our experience in specialist medicine supply to coordinate sourcing, temperature-controlled logistics and delivery to the agreed destination. Our focus is timely access to your prescribed medicine, careful handling and clear updates throughout the supply process.
 
-For details on [tofersen price in India](https://247qualitymeds.com/product/tofersen/), availability and expected delivery timelines, contact **+91 9967979080** with your prescription, delivery location and planned treatment date.
+For details on [tofersen price in India](https://247qualitymeds.com/product/tofersen/) , availability and expected delivery timelines, contact **+91 9967979080** with your prescription, delivery location and planned treatment date.
