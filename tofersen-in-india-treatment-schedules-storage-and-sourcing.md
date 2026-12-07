@@ -1,6 +1,6 @@
 # Tofersen After Prescription: Treatment Visits, Storage and What the Evidence Shows
 
-[Qalsody in India](https://247qualitymeds.com/product/tofersen/) available under **Named Patient Program**
+[Qalsody in India](https://247qualitymeds.com/product/tofersen/) (tofersen) available under **Named Patient Program**
 
 A prescription for tofersen can prompt a question: what did the treatment actually show in studies? The FDA label reports a 55% reduction in blood neurofilament light chain (NfL), a marker of nerve-cell injury, at 28 weeks, compared with a 12% increase with placebo. Yet the difference in the study’s main measure of daily functioning was not statistically significant. These findings help explain both the basis for approval and the uncertainty around how an individual patient may respond.
 
