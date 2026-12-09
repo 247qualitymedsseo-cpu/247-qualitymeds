@@ -14,6 +14,8 @@ Ojjaara is FDA-approved for adults with intermediate or high-risk myelofibrosis 
 
 Ojjaara is the brand name for momelotinib, from GSK (GlaxoSmithKline) of Durham, North Carolina. The US FDA first approved it in 2023. The prescribing information was revised in May 2026, and a March 2026 update added a warning about symptoms returning after treatment is interrupted or stopped.
 
+For more information on: [momelotinib in India](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara in India](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara 200 mg tablet](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara price](https://247qualitymeds.com/product/momelotinib/) , [momelotinib price](https://247qualitymeds.com/product/momelotinib/)
+
 ## Once-Daily Treatment Still Requires Ongoing Review
 
 Ojjaara stands out in three ways. First, it was developed for myelofibrosis patients who are anemic, and it was tested both after earlier JAK inhibitor treatment and in patients who had never taken one. Second, it is a once-daily tablet, taken with or without food, with no clinically significant food effect. Third, symptoms may worsen after treatment is interrupted or stopped. Serious complications have occurred after discontinuation of JAK inhibitors. Patients should not interrupt or stop Ojjaara without consulting their hematologist, who may consider gradual dose reduction when stopping for reasons other than potentially life-threatening toxicity. Blood counts and liver tests are checked before and during treatment. Liver tests are monitored monthly for the first six months, then periodically as clinically indicated.
