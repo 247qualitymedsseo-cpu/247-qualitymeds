@@ -50,4 +50,4 @@ Momelotinib may harm an unborn baby. Females of reproductive potential who are n
 
 ## How to Buy Ojjaara in India
 
-To buy Ojjaara online in India with a valid prescription, contact the 24/7QualityMeds team at +91 9967979080 for availability and the current price for your prescribed strength and quantity.
+To [buy Ojjaara online in India](https://247qualitymeds.com/product/momelotinib/) with a valid prescription, contact the 24/7QualityMeds team at +91 9967979080 for availability and the current price for your prescribed strength and quantity.
