@@ -15,7 +15,7 @@ Ojjaara is FDA-approved for adults with intermediate or high-risk myelofibrosis 
 Ojjaara is the brand name for momelotinib, from GSK (GlaxoSmithKline) of Durham, North Carolina. The US FDA first approved it in 2023. The prescribing information was revised in May 2026, and a March 2026 update added a warning about symptoms returning after treatment is interrupted or stopped.
 
 **For more information on:** [buy Ojjaara](https://247qualitymeds.com/product/momelotinib/) , [momelotinib in India](https://247qualitymeds.com/product/momelotinib/) , [buy momelotinib
-](https://247qualitymeds.com/product/momelotinib/)  , [Ojjaara in India](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara 200 mg tablet](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara price](https://247qualitymeds.com/product/momelotinib/) , [momelotinib price](https://247qualitymeds.com/product/momelotinib/)
+](https://247qualitymeds.com/product/momelotinib/), [Ojjaara in India](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara 200 mg tablet](https://247qualitymeds.com/product/momelotinib/) , [Ojjaara price](https://247qualitymeds.com/product/momelotinib/) , [momelotinib price](https://247qualitymeds.com/product/momelotinib/)
 
 ## Once-Daily Treatment Still Requires Ongoing Review
 
