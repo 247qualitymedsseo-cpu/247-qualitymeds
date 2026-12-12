@@ -1,7 +1,5 @@
 # How Doctors Decide to Use Pemazyre in Treatment Plans
 
-**[Buy pemigatinib](https://247qualitymeds.com/product/pemigatinib/), [Pemazyre in India](https://247qualitymeds.com/product/pemigatinib/)**
-
 Doctors play a huge role in diagnosis of the disease and to decide the treatment plan according to the patient’s history and severity of the disease.
 
 ## What Is the Role of Pemazyre?
@@ -11,6 +9,8 @@ Doctors play a huge role in diagnosis of the disease and to decide the treatment
 ## Multidisciplinary Role of Doctors
 
 It’s the teamwork of doctors that serves the patient’s needs that includes oncologists (cancer specialist), pathologists(doctor who diagnoses), genetic specialists, radiologists and ophthalmologists(eye specialist).
+
+**[buy pemigatinib](https://247qualitymeds.com/product/pemigatinib/), [Pemazyre in India](https://247qualitymeds.com/product/pemigatinib/)**
 
 ## Eligibility Criteria of Pemazyre
 
