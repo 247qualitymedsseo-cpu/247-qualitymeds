@@ -1,4 +1,4 @@
-#How Doctors Decide to Use Pemazyre in Treatment Plans
+# How Doctors Decide to Use Pemazyre in Treatment Plans
 
 **[Buy pemigatinib](https://247qualitymeds.com/product/pemigatinib/), [Pemazyre in India](https://247qualitymeds.com/product/pemigatinib/)**
 
