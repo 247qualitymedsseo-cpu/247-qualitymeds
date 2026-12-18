@@ -2,7 +2,7 @@
 
 ![Cytogam in India, CMV infection risk and prevention in D+/R− transplant recipients](https://miro.medium.com/v2/resize:fit:700/1*YjYhK5gqSDZ-XZb0ybZXhA.png)
 
-[Cytogam in India](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/), CMV infection risk and prevention in D+/R− transplant recipients
+[Cytogam in India](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/) , CMV infection risk and prevention in D+/R− transplant recipients
 
 Cytomegalovirus (CMV), [Cytogam](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/) is one of the most significant viral infections affecting patients after solid organ transplantation. Although it can affect transplant recipients with different immune statuses, the risk is particularly high when an organ is received from a CMV-positive donor by a recipient who has never been exposed to the virus. This combination, known as CMV D+/R−, represents the highest-risk donor–recipient serological category for primary CMV infection.
 
