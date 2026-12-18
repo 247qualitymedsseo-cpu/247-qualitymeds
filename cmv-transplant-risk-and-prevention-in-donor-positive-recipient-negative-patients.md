@@ -86,7 +86,7 @@ CMV D+/R− represents a particularly high-risk situation in solid organ transpl
 
 Antiviral prophylaxis, particularly with valganciclovir, remains an important prevention strategy, while pre-emptive therapy offers an alternative through regular viral load monitoring and early intervention. Continued surveillance after prophylaxis, safe blood transfusions and prompt evaluation of symptoms also contribute to reducing complications.
 
-Ultimately, effective CMV management in D+/R− recipients is essential not only for preventing primary infection and severe disease but also for protecting long-term graft function and transplant outcomes. Contact 24/7QualityMeds to access Cytomegalovirus Immunoglobulin Intravenous Human, [**Cytogam in India**](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/).
+Ultimately, effective CMV management in D+/R− recipients is essential not only for preventing primary infection and severe disease but also for protecting long-term graft function and transplant outcomes. Contact 24/7QualityMeds to access [Cytomegalovirus Immunoglobulin Intravenous Human](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/), [**Cytogam in India**](https://247qualitymeds.com/product/cytomegalovirus-immunoglobulin-intravenous-human/).
 
 ## References
 
