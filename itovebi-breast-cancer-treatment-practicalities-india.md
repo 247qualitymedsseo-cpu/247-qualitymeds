@@ -46,9 +46,9 @@ INAVO120 randomized 325 patients to Itovebi or placebo, each added to palbocicli
 
 The results also need context. Progression-free survival was assessed by investigators, with consistent findings from a blinded independent central review. Only 1.2% of randomized patients had previously received a CDK4/6 inhibitor. Among patients who received Itovebi in the safety population, 15% were aged 65 or older. With Itovebi plus palbociclib and fulvestrant, serious adverse reactions occurred in 24%, fatal adverse reactions in 3.7%, and adverse reactions led to Itovebi dose interruptions in 69%. Patients receiving the Itovebi combination also reported greater bother from treatment side effects than those receiving placebo plus palbociclib and fulvestrant.
 
-## What Determines Itovebi Price in India?
+## What Determines [Itovebi Price](https://247qualitymeds.com/product/inavolisib/) in India?
 
-Itovebi price starts with strength and tablet count, since a 9 mg bottle, a 3 mg bottle used at 6 mg and a 3 mg bottle used at 3 mg last 28, 14 and 28 days respectively. Source market, procurement, import documentation, shipping and handling then shape the current price. Palbociclib, fulvestrant and any prescribed LHRH agonist are separate medicines.
+[Itovebi price](https://247qualitymeds.com/product/inavolisib/) starts with strength and tablet count, since a 9 mg bottle, a 3 mg bottle used at 6 mg and a 3 mg bottle used at 3 mg last 28, 14 and 28 days respectively. Source market, procurement, import documentation, shipping and handling then shape the current price. Palbociclib, fulvestrant and any prescribed LHRH agonist are separate medicines.
 
 ## What to Confirm Before Arranging Itovebi Delivery
 
@@ -74,7 +74,7 @@ Share all prescription medicines, over-the-counter products and supplements with
 
 ## Where to [Buy Itovebi](https://247qualitymeds.com/product/inavolisib/) in India
 
-For patients, caregivers and hospitals looking to buy Itovebi in India, 24/7QualityMeds offers assistance with medicine availability, current pricing and international sourcing. Whether you are based in Mumbai, Delhi, Hyderabad or elsewhere across India, our team can help address your questions about product access and delivery arrangements. Call +91 9967979080 or connect through 24/7QualityMeds to discuss your requirements.
+For patients, caregivers and hospitals looking to [buy Itovebi](https://247qualitymeds.com/product/inavolisib/) in India, 24/7QualityMeds offers assistance with medicine availability, current pricing and international sourcing. Whether you are based in Mumbai, Delhi, Hyderabad or elsewhere across India, our team can help address your questions about product access and delivery arrangements. Call +91 9967979080 or connect through 24/7QualityMeds to discuss your requirements.
 
 ## Reference
 
