@@ -1,7 +1,5 @@
 # Lab Tests, Biomarkers, and Beyond: Managing Itovebi Therapy
 
-[**Itovebi in India**](https://247qualitymeds.com/product/inavolisib/) with treatment monitoring, biomarker testing and medicine access information
-
 Thorough monitoring of the patient is equally essential as the drug intake in case of [***Itovebi***](https://247qualitymeds.com/product/inavolisib/) therapy. But not sure how to get monitoring steps? Here’s the checklist of the tests you should be aware of.
 
 ## Fundamentals of Itovebi
