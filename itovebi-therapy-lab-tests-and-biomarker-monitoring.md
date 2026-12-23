@@ -29,10 +29,10 @@ These basic laboratory tests are not limited till the diagnosis, it is done thro
 
 Check for common side effects: Increased blood sugar levels, stomatitis (inflammation of tissue lining the mouth and lips), nausea, diarrhoea, COVID-19 infection and headache.
 
-**For increased blood glucose levels**: Administer anti-hyperglycemic medications and modify the Itovebi based on the severity.
+**1. For increased blood glucose levels**: Administer anti-hyperglycemic medications and modify the Itovebi based on the severity.
 
-**For Stomatitis**: Corticosteroid based mouthwashes are advised. The dose of Itovebi is corrected accordingly.
+**2. For Stomatitis**: Corticosteroid based mouthwashes are advised. The dose of Itovebi is corrected accordingly.
 
-**For Diarrhoea**: Advise patients to start antidiarrheal treatment, increase oral fluids, and notify your healthcare provider if severe diarrhea occurs. Interrupt, reduce dose or discontinue treatment if severe diarrhea occurs.
+**3. For Diarrhoea**: Advise patients to start antidiarrheal treatment, increase oral fluids, and notify your healthcare provider if severe diarrhea occurs. Interrupt, reduce dose or discontinue treatment if severe diarrhea occurs.
 
 Early detection can be manageable. As time passes, the side effects become severe. Your body speaks, so listen to your body and take early actions. Get in touch for more information on monitoring strategies at 24/7QulaityMeds. Call us at **+91 9967979080** to access [**Itovebi in India**](https://247qualitymeds.com/product/inavolisib/).
