@@ -2,7 +2,7 @@
 
 In a study of 548 adults with previously treated follicular lymphoma, adding tafasitamab to lenalidomide and rituximab increased estimated median progression-free survival from 13.9 to 22.4 months. This measures time before the cancer worsened or the patient died, rather than overall survival, and does not predict an individual outcome. The finding also belongs to that particular lymphoma diagnosis and combination; it should not be applied to every patient receiving tafasitamab.
 
-That distinction matters when arranging [**monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/). The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
+That distinction matters when arranging [**monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/) . The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
 
 ## Where Does Tafasitamab Fit When Lymphoma Returns?
 
@@ -42,7 +42,7 @@ Monjuvi is dosed at 12 mg/kg using actual body weight and supplied in 200 mg sin
 
 Provide the prescription, patient identification and contact details, relevant medical reports, prescribed quantity and receiving hospital information. Including the lymphoma subtype, current treatment cycle and planned infusion dates helps avoid a request being priced or processed for the wrong treatment period. The prescription is a formal requirement for the personal-use application; supporting documents and authorisation requirements should be confirmed for the specific case.
 
-Patients and hospitals can contact 24/7QualityMeds with these details for assistance reviewing tafasitamab availability, sourcing requirements and access-related costs. For prescribed medicine access in Mumbai, Delhi and across India, call **+91 9967979080** to [**Monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/).
+Patients and hospitals can contact 24/7QualityMeds with these details for assistance reviewing tafasitamab availability, sourcing requirements and access-related costs. For prescribed medicine access in Mumbai, Delhi and across India, call **+91 9967979080** to [**Monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/) .
 
 ## References
 
