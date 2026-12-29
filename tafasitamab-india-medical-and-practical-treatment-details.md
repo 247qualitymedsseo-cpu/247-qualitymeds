@@ -2,7 +2,7 @@
 
 In a study of **548 adults with previously treated follicular lymphoma**, adding tafasitamab to lenalidomide and rituximab increased estimated median progression-free survival from **13.9 to 22.4 months**. This measures time before the cancer worsened or the patient died, rather than overall survival, and does not predict an individual outcome. The finding also belongs to that particular lymphoma diagnosis and combination; it should not be applied to every patient receiving tafasitamab.
 
-That distinction matters when arranging **[tafasitamab in India]**(https://247qualitymeds.com/product/tafasitamab-cxix/). The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
+That distinction matters when arranging [**tafasitamab in India**](https://247qualitymeds.com/product/tafasitamab-cxix/). The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
 
 ## Where Does Tafasitamab Fit When Lymphoma Returns?
 
