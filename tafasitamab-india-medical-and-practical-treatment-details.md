@@ -2,7 +2,7 @@
 
 In a study of 548 adults with previously treated follicular lymphoma, adding tafasitamab to lenalidomide and rituximab increased estimated median progression-free survival from 13.9 to 22.4 months. This measures time before the cancer worsened or the patient died, rather than overall survival, and does not predict an individual outcome. The finding also belongs to that particular lymphoma diagnosis and combination; it should not be applied to every patient receiving tafasitamab.
 
-That distinction matters when arranging [**tafasitamab in India**](https://247qualitymeds.com/product/tafasitamab-cxix/). The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
+That distinction matters when arranging [**monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/). The diagnosis, companion medicines and treatment cycle determine what is prescribed, how frequently hospital visits occur and how much medicine is required.
 
 ## Where Does Tafasitamab Fit When Lymphoma Returns?
 
@@ -36,7 +36,7 @@ Where personal-use import is applicable, Rule 36 of India’s Drugs Rules provid
 
 ## What Goes Into the Cost of a Tafasitamab Treatment Cycle?
 
-Monjuvi is dosed at 12 mg/kg using actual body weight and supplied in 200 mg single-dose vials. Tafasitamab price in India should therefore specify the vial quantity and treatment period covered. The total cost includes medicine sourcing, refrigerated transport, handling and applicable import charges. Confirm whether companion medicines and hospital services are charged separately. Unopened Monjuvi requires storage at 2°C–8°C, protected from light in its original carton, without freezing or shaking. The receiving facility must be ready to maintain those conditions.
+Monjuvi is dosed at 12 mg/kg using actual body weight and supplied in 200 mg single-dose vials. [**Tafasitamab price**](https://247qualitymeds.com/product/tafasitamab-cxix/) in India should therefore specify the vial quantity and treatment period covered. The total cost includes medicine sourcing, refrigerated transport, handling and applicable import charges. Confirm whether companion medicines and hospital services are charged separately. Unopened Monjuvi requires storage at 2°C–8°C, protected from light in its original carton, without freezing or shaking. The receiving facility must be ready to maintain those conditions.
 
 ## Which Patient and Treatment Details Are Needed to Begin a Medicine Request?
 
