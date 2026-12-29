@@ -42,7 +42,7 @@ Monjuvi is dosed at 12 mg/kg using actual body weight and supplied in 200 mg sin
 
 Provide the prescription, patient identification and contact details, relevant medical reports, prescribed quantity and receiving hospital information. Including the lymphoma subtype, current treatment cycle and planned infusion dates helps avoid a request being priced or processed for the wrong treatment period. The prescription is a formal requirement for the personal-use application; supporting documents and authorisation requirements should be confirmed for the specific case.
 
-Patients and hospitals can contact **24/7QualityMeds** with these details for assistance reviewing tafasitamab availability, sourcing requirements and access-related costs. For prescribed medicine access in **Mumbai, Delhi and across India**, call **+91 9967979080 to [buy Monjuvi](https://247qualitymeds.com/product/tafasitamab-cxix/) in India**.
+Patients and hospitals can contact **24/7QualityMeds** with these details for assistance reviewing tafasitamab availability, sourcing requirements and access-related costs. For prescribed medicine access in **Mumbai, Delhi and across India**, call **+91 9967979080 to [**Monjuvi in India**](https://247qualitymeds.com/product/tafasitamab-cxix/).
 
 ## References
 
