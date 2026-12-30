@@ -24,8 +24,8 @@ By lowering SOD1 protein production, tofersen aims to reduce the toxic effects a
 
 This relationship provides two different measures of treatment activity:
 
-1. SOD1 reduction: Indicates that the treatment is reaching its molecular target and reducing the production of the disease-associated protein.
-2. Neurofilament reduction: Provides evidence that the treatment is influencing neuronal and axonal injury.
+1. **SOD1 reduction**: Indicates that the treatment is reaching its molecular target and reducing the production of the disease-associated protein.
+2. **Neurofilament reduction**: Provides evidence that the treatment is influencing neuronal and axonal injury.
 
 Together, these measurements help researchers understand whether a targeted treatment is producing the intended biological effects.
 
