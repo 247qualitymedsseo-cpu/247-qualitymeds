@@ -73,7 +73,7 @@ Ongoing research, including the ATLAS study investigating tofersen in presymptom
 
 As research advances, combining neurofilament measurements with genetic information, clinical assessments and other biological markers may help identify disease activity earlier and improve the monitoring of treatment responses.
 
-Ultimately, neurofilament reduction provides an important indication that Qalsody is affecting the biological processes associated with SOD1-ALS. While it is not a standalone measure of clinical recovery, it offers valuable insight into treatment activity and represents a significant step towards more targeted, biomarker-guided approaches to managing this progressive neurological disease. To **buy [tofersen injection**](https://247qualitymeds.com/product/tofersen/) , call 24/7QualityMeds at **+91 9967979080**.
+Ultimately, neurofilament reduction provides an important indication that Qalsody is affecting the biological processes associated with SOD1-ALS. While it is not a standalone measure of clinical recovery, it offers valuable insight into treatment activity and represents a significant step towards more targeted, biomarker-guided approaches to managing this progressive neurological disease. To **buy** [**tofersen injection**](https://247qualitymeds.com/product/tofersen/) , call 24/7QualityMeds at **+91 9967979080**.
 
 ## References
 
